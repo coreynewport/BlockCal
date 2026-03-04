@@ -1,0 +1,11 @@
+services:
+  blockcal:
+    build: .
+    ports:
+      - "4000:4000"
+    volumes:
+      - blockcal-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  blockcal-data:
